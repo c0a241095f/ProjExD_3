@@ -210,8 +210,6 @@ def main():
             beam.update(screen)   
         for bomb in bombs:  # 爆弾が存在していたら
             bomb.update(screen)
-        
-        
         score.update(screen)
         pg.display.update()
 
